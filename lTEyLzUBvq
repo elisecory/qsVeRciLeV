@@ -1,0 +1,36 @@
+```python
+import random
+
+# Generate a random list of numbers
+numbers = [random.randint(1, 100) for _ in range(10)]
+
+# Sort the list in ascending order
+numbers.sort()
+
+# Print the sorted list
+print(numbers)
+
+# Calculate the sum of the list
+total = sum(numbers)
+
+# Print the total sum
+print("Total:", total)
+
+# Check if the total is even or odd
+if total % 2 == 0:
+    print("The total is even")
+else:
+    print("The total is odd")
+
+# Create a dictionary with random keys and values
+my_dict = {chr(random.randint(65, 90)): random.randint(1, 100) for _ in range(5)}
+
+# Print the dictionary
+print(my_dict)
+
+# Calculate the average of the values in the dictionary
+average = sum(my_dict.values()) / len(my_dict)
+
+# Print the average
+print("Average:", average)
+```
